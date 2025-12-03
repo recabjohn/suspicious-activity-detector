@@ -1,0 +1,56 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs (keep structure but not content)
+logs/*.log
+!logs/.gitkeep
+
+# Snapshots (optional - can be large)
+# Uncomment if you want to exclude snapshots
+# snapshots/
+
+# Model files (can download separately)
+# *.pt
+
+# Heatmaps (generated data)
+heatmaps/*.png
+heatmaps/*.jpg
+!heatmaps/.gitkeep
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/

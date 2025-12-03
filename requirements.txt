@@ -1,0 +1,14 @@
+ultralytics==8.0.196
+opencv-python==4.8.1.78
+mediapipe==0.10.7
+torch>=2.0.0
+torchvision>=0.15.0
+python-dotenv==1.0.0
+streamlit==1.28.1
+twilio==8.2.0
+Pillow==10.0.1
+numpy==1.24.3
+plotly==5.17.0
+pandas==2.0.3
+requests==2.31.0
+email-validator==2.1.0

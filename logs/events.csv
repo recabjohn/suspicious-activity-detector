@@ -1,0 +1,491 @@
+Timestamp,Event_Type,Confidence,Location,Person_Count,Zone,Severity,Snapshot_Path,Description
+2025-08-05 20:08:30,zone_intrusion,0.4097999036312103,,1,,high,snapshots/zone_intrusion_20250805_200830.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:08:31,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250805_200831.jpg,Sudden running detected (speed: 55.6px/frame)
+2025-08-05 20:08:31,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250805_200831.jpg,Person fall detected - Emergency response needed
+2025-08-05 20:08:32,violence_detected,0.52,,2,,high,snapshots/violence_detected_20250805_200832.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:08:35,zone_intrusion,0.9508203864097595,,1,,high,snapshots/zone_intrusion_20250805_200835.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:08:40,zone_intrusion,0.9091946482658386,,1,,high,snapshots/zone_intrusion_20250805_200840.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:08:46,zone_intrusion,0.9377642869949341,,1,,high,snapshots/zone_intrusion_20250805_200846.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:08:51,zone_intrusion,0.9051002860069275,,1,,high,snapshots/zone_intrusion_20250805_200851.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:08:51,sudden_running,0.7,,3,,medium,snapshots/sudden_running_20250805_200851.jpg,Sudden running detected (speed: 57.3px/frame)
+2025-08-05 20:08:51,violence_detected,0.5800000000000001,,2,,high,snapshots/violence_detected_20250805_200851.jpg,Violence/Fighting detected (intensity: 0.58)
+2025-08-05 20:08:56,zone_intrusion,0.8867110013961792,,1,,high,snapshots/zone_intrusion_20250805_200856.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:00,violence_detected,0.52,,2,,high,snapshots/violence_detected_20250805_200900.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:09:01,zone_intrusion,0.9115594029426575,,1,,high,snapshots/zone_intrusion_20250805_200901.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:06,zone_intrusion,0.8865174055099487,,1,,high,snapshots/zone_intrusion_20250805_200906.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:06,violence_detected,0.52,,2,,high,snapshots/violence_detected_20250805_200906.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:09:11,zone_intrusion,0.8871150612831116,,1,,high,snapshots/zone_intrusion_20250805_200911.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:16,zone_intrusion,0.9125540852546692,,1,,high,snapshots/zone_intrusion_20250805_200916.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:21,zone_intrusion,0.8805577754974365,,1,,high,snapshots/zone_intrusion_20250805_200921.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:26,zone_intrusion,0.8803920745849609,,1,,high,snapshots/zone_intrusion_20250805_200926.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:31,zone_intrusion,0.9141812920570374,,1,,high,snapshots/zone_intrusion_20250805_200931.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:36,zone_intrusion,0.9222007989883423,,1,,high,snapshots/zone_intrusion_20250805_200936.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:41,zone_intrusion,0.8938676118850708,,1,,high,snapshots/zone_intrusion_20250805_200941.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:46,zone_intrusion,0.9289048314094543,,1,,high,snapshots/zone_intrusion_20250805_200946.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:46,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20250805_200946.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:09:51,zone_intrusion,0.7372103929519653,,1,,high,snapshots/zone_intrusion_20250805_200951.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:09:54,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20250805_200954.jpg,Sudden running detected (speed: 50.1px/frame)
+2025-08-05 20:09:56,zone_intrusion,0.7838963866233826,,2,,high,snapshots/zone_intrusion_20250805_200956.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:02,zone_intrusion,0.9426559805870056,,1,,high,snapshots/zone_intrusion_20250805_201002.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:07,violence_detected,0.5399999999999999,,1,,high,snapshots/violence_detected_20250805_201007.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-08-05 20:10:07,zone_intrusion,0.8949973583221436,,1,,high,snapshots/zone_intrusion_20250805_201007.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:12,zone_intrusion,0.8678826093673706,,1,,high,snapshots/zone_intrusion_20250805_201012.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:14,violence_detected,0.6199999999999999,,1,,high,snapshots/violence_detected_20250805_201014.jpg,Violence/Fighting detected (intensity: 0.62)
+2025-08-05 20:10:18,zone_intrusion,0.8642175197601318,,1,,high,snapshots/zone_intrusion_20250805_201018.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:23,zone_intrusion,0.9100984930992126,,1,,high,snapshots/zone_intrusion_20250805_201023.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:28,zone_intrusion,0.9292271137237549,,1,,high,snapshots/zone_intrusion_20250805_201028.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:33,zone_intrusion,0.9345481395721436,,1,,high,snapshots/zone_intrusion_20250805_201033.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:10:38,zone_intrusion,0.9373716115951538,,1,,high,snapshots/zone_intrusion_20250805_201038.jpg,Unauthorized access to Restricted Area
+2025-08-05 20:11:53,zone_intrusion,0.815136730670929,,1,,high,snapshots/zone_intrusion_20250805_201153.jpg,Unauthorized access to Private Office
+2025-08-05 20:12:00,zone_intrusion,0.5232776403427124,,2,,high,snapshots/zone_intrusion_20250805_201200.jpg,Unauthorized access to Executive Suite
+2025-08-05 20:12:00,violence_detected,0.6,,2,,high,snapshots/violence_detected_20250805_201200.jpg,Violence/Fighting detected (intensity: 0.60)
+2025-08-05 20:12:06,zone_intrusion,0.9059451222419739,,1,,high,snapshots/zone_intrusion_20250805_201206.jpg,Unauthorized access to Private Office
+2025-08-05 20:12:06,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250805_201206.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:12:13,zone_intrusion,0.41990119218826294,,2,,high,snapshots/zone_intrusion_20250805_201213.jpg,Unauthorized access to Executive Suite
+2025-08-05 20:12:17,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250805_201217.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:12:20,zone_intrusion,0.9088399410247803,,1,,high,snapshots/zone_intrusion_20250805_201220.jpg,Unauthorized access to Private Office
+2025-08-05 20:12:25,zone_intrusion,0.910946249961853,,1,,high,snapshots/zone_intrusion_20250805_201225.jpg,Unauthorized access to Private Office
+2025-08-05 20:12:30,zone_intrusion,0.8792288303375244,,1,,high,snapshots/zone_intrusion_20250805_201230.jpg,Unauthorized access to Private Office
+2025-08-05 20:15:13,violence_detected,0.5199999999999999,,2,,high,snapshots/violence_detected_20250805_201513.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:18:40,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250805_201840.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:19:54,violence_detected,0.5399999999999999,,2,,high,snapshots/violence_detected_20250805_201954.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-08-05 20:20:00,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250805_202000.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-08-05 20:20:12,violence_detected,0.5399999999999999,,0,,high,snapshots/violence_detected_20250805_202012.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-08-05 20:22:11,violence_detected,0.6,,1,,high,snapshots/violence_detected_20250805_202211.jpg,Violence/Fighting detected (intensity: 0.60)
+2025-08-05 20:22:25,loitering,0.75,,1,,medium,snapshots/loitering_20250805_202225.jpg,Loitering detected - Duration: 15.0s
+2025-08-05 20:22:30,loitering,0.75,,1,,medium,snapshots/loitering_20250805_202230.jpg,Loitering detected - Duration: 20.1s
+2025-08-05 20:22:35,loitering,0.75,,1,,medium,snapshots/loitering_20250805_202235.jpg,Loitering detected - Duration: 25.1s
+2025-09-16 10:33:16,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103316.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:17,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20250916_103317.jpg,Sudden running detected (speed: 54.2px/frame)
+2025-09-16 10:33:18,violence_detected,0.5599999999999999,,4,,high,snapshots/violence_detected_20250916_103318.jpg,Violence/Fighting detected (intensity: 0.56)
+2025-09-16 10:33:21,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103321.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:24,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20250916_103324.jpg,Sudden running detected (speed: 59.0px/frame)
+2025-09-16 10:33:27,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103327.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:32,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103332.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:37,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103337.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:42,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103342.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:47,overcrowding,0.8,,6,,medium,snapshots/overcrowding_20250916_103347.jpg,Overcrowding detected - 6 people present
+2025-09-16 10:33:49,sudden_running,0.7,,7,,medium,snapshots/sudden_running_20250916_103349.jpg,Sudden running detected (speed: 56.1px/frame)
+2025-09-16 10:33:52,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103352.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:57,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103357.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:33:59,loitering,0.75,,5,,medium,snapshots/loitering_20250916_103359.jpg,Loitering detected - Duration: 15.0s
+2025-09-16 10:34:02,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103402.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:34:04,loitering,0.75,,4,,medium,snapshots/loitering_20250916_103404.jpg,Loitering detected - Duration: 20.0s
+2025-09-16 10:34:06,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20250916_103406.jpg,Sudden running detected (speed: 51.6px/frame)
+2025-09-16 10:34:07,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103407.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:34:12,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103412.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:34:13,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20250916_103413.jpg,Sudden running detected (speed: 72.4px/frame)
+2025-09-16 10:34:15,loitering,0.75,,5,,medium,snapshots/loitering_20250916_103415.jpg,Loitering detected - Duration: 15.0s
+2025-09-16 10:34:17,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250916_103417.jpg,Overcrowding detected - 5 people present
+2025-09-16 10:34:20,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20250916_103420.jpg,Sudden running detected (speed: 63.5px/frame)
+2025-09-16 10:34:30,loitering,0.75,,4,,medium,snapshots/loitering_20250916_103430.jpg,Loitering detected - Duration: 15.0s
+2025-09-16 10:34:35,loitering,0.75,,4,,medium,snapshots/loitering_20250916_103435.jpg,Loitering detected - Duration: 20.0s
+2025-09-17 07:57:04,violence_detected,0.64,,1,,high,snapshots/violence_detected_20250917_075704.jpg,Violence/Fighting detected (intensity: 0.64)
+2025-09-17 07:57:09,violence_detected,0.9400000000000001,,1,,high,snapshots/violence_detected_20250917_075709.jpg,Violence/Fighting detected (intensity: 0.94)
+2025-09-17 07:57:12,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_075712.jpg,Person fall detected - Emergency response needed
+2025-09-17 07:57:14,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_075714.jpg,Person fall detected - Emergency response needed
+2025-09-17 07:57:21,weapon_scissors,0.5714266300201416,"(239, 293)",1,,high,snapshots/weapon_scissors_20250917_075721.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.57 confidence at location (239, 293)"
+2025-09-17 07:57:23,weapon_scissors,0.4182833135128021,"(179, 303)",1,,high,snapshots/weapon_scissors_20250917_075723.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.42 confidence at location (179, 303)"
+2025-09-17 07:57:30,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250917_075730.jpg,Sudden running detected (speed: 80.5px/frame)
+2025-09-17 07:57:40,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250917_075740.jpg,Sudden running detected (speed: 90.2px/frame)
+2025-09-17 07:57:40,weapon_scissors,0.44472020864486694,"(498, 380)",1,,high,snapshots/weapon_scissors_20250917_075740.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.44 confidence at location (498, 380)"
+2025-09-17 07:57:42,weapon_knife,0.41783031821250916,"(429, 395)",1,,high,snapshots/weapon_knife_20250917_075742.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.42 confidence at location (429, 395)"
+2025-09-17 07:57:42,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250917_075742.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 07:57:43,weapon_scissors,0.42696601152420044,"(449, 395)",1,,high,snapshots/weapon_scissors_20250917_075743.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.43 confidence at location (449, 395)"
+2025-09-17 07:57:44,violence_detected,0.7,,1,,high,snapshots/violence_detected_20250917_075744.jpg,Violence/Fighting detected (intensity: 0.70)
+2025-09-17 07:57:47,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250917_075747.jpg,Sudden running detected (speed: 50.1px/frame)
+2025-09-17 07:57:48,weapon_knife,0.5005853772163391,"(147, 548)",2,,high,snapshots/weapon_knife_20250917_075748.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.50 confidence at location (147, 548)"
+2025-09-17 07:57:52,weapon_knife,0.5052165389060974,"(175, 457)",1,,high,snapshots/weapon_knife_20250917_075752.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.51 confidence at location (175, 457)"
+2025-09-17 07:57:53,weapon_scissors,0.615725040435791,"(206, 451)",1,,high,snapshots/weapon_scissors_20250917_075753.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.62 confidence at location (206, 451)"
+2025-09-17 07:57:53,weapon_baseball bat,0.4514188766479492,"(215, 443)",1,,high,snapshots/weapon_baseball bat_20250917_075753.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.45 confidence at location (215, 443)"
+2025-09-17 07:57:55,weapon_scissors,0.6160938143730164,"(239, 464)",1,,high,snapshots/weapon_scissors_20250917_075755.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.62 confidence at location (239, 464)"
+2025-09-17 08:02:23,weapon_knife,0.49842995405197144,"(140, 387)",1,,high,snapshots/weapon_knife_20250917_080223.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.50 confidence at location (140, 387)"
+2025-09-17 08:02:24,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250917_080224.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 08:02:25,weapon_knife,0.4383958876132965,"(411, 212)",1,,high,snapshots/weapon_knife_20250917_080225.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.44 confidence at location (411, 212)"
+2025-09-17 08:02:26,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080226.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:28,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080228.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:30,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080230.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:31,weapon_knife,0.4103410542011261,"(620, 345)",1,,high,snapshots/weapon_knife_20250917_080231.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (620, 345)"
+2025-09-17 08:02:32,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250917_080232.jpg,Sudden running detected (speed: 67.1px/frame)
+2025-09-17 08:02:33,weapon_knife,0.6683098673820496,"(542, 313)",1,,high,snapshots/weapon_knife_20250917_080233.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.67 confidence at location (542, 313)"
+2025-09-17 08:02:36,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080236.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:36,weapon_knife,0.43783003091812134,"(533, 354)",1,,high,snapshots/weapon_knife_20250917_080236.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.44 confidence at location (533, 354)"
+2025-09-17 08:02:38,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080238.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:39,weapon_knife,0.4149959087371826,"(526, 295)",1,,high,snapshots/weapon_knife_20250917_080239.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (526, 295)"
+2025-09-17 08:02:40,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080240.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:42,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080242.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:43,weapon_knife,0.42075061798095703,"(529, 292)",1,,high,snapshots/weapon_knife_20250917_080243.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.42 confidence at location (529, 292)"
+2025-09-17 08:02:44,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080244.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:45,weapon_knife,0.46437501907348633,"(525, 287)",1,,high,snapshots/weapon_knife_20250917_080245.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.46 confidence at location (525, 287)"
+2025-09-17 08:02:46,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080246.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:47,weapon_knife,0.6818200349807739,"(520, 285)",1,,high,snapshots/weapon_knife_20250917_080247.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.68 confidence at location (520, 285)"
+2025-09-17 08:02:48,loitering,0.75,,1,,medium,snapshots/loitering_20250917_080248.jpg,Loitering detected - Duration: 15.0s
+2025-09-17 08:02:48,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080248.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:49,weapon_knife,0.4973698556423187,"(512, 284)",1,,high,snapshots/weapon_knife_20250917_080249.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.50 confidence at location (512, 284)"
+2025-09-17 08:02:50,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080250.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:51,weapon_knife,0.41387107968330383,"(506, 274)",0,,high,snapshots/weapon_knife_20250917_080251.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (506, 274)"
+2025-09-17 08:02:52,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080252.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:53,weapon_knife,0.6093515753746033,"(499, 261)",1,,high,snapshots/weapon_knife_20250917_080253.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.61 confidence at location (499, 261)"
+2025-09-17 08:02:54,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080254.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:54,weapon_scissors,0.5175568461418152,"(481, 336)",1,,high,snapshots/weapon_scissors_20250917_080254.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.52 confidence at location (481, 336)"
+2025-09-17 08:02:55,weapon_knife,0.6886370182037354,"(487, 334)",1,,high,snapshots/weapon_knife_20250917_080255.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.69 confidence at location (487, 334)"
+2025-09-17 08:02:56,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080256.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:57,weapon_knife,0.5469077825546265,"(478, 330)",1,,high,snapshots/weapon_knife_20250917_080257.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.55 confidence at location (478, 330)"
+2025-09-17 08:02:58,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080258.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:02:58,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250917_080258.jpg,Sudden running detected (speed: 87.9px/frame)
+2025-09-17 08:03:00,weapon_knife,0.6441739201545715,"(313, 435)",1,,high,snapshots/weapon_knife_20250917_080300.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.64 confidence at location (313, 435)"
+2025-09-17 08:03:01,fall_detected,0.85,,2,,high,snapshots/fall_detected_20250917_080301.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:03,weapon_knife,0.5254166126251221,"(487, 361)",1,,high,snapshots/weapon_knife_20250917_080303.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.53 confidence at location (487, 361)"
+2025-09-17 08:03:08,weapon_knife,0.4231749475002289,"(417, 339)",2,,high,snapshots/weapon_knife_20250917_080308.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.42 confidence at location (417, 339)"
+2025-09-17 08:03:08,violence_detected,0.52,,1,,high,snapshots/violence_detected_20250917_080308.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 08:03:08,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080308.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:12,weapon_knife,0.5448004007339478,"(698, 479)",1,,high,snapshots/weapon_knife_20250917_080312.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.54 confidence at location (698, 479)"
+2025-09-17 08:03:13,violence_detected,0.5800000000000001,,2,,high,snapshots/violence_detected_20250917_080313.jpg,Violence/Fighting detected (intensity: 0.58)
+2025-09-17 08:03:14,weapon_knife,0.571109414100647,"(479, 321)",1,,high,snapshots/weapon_knife_20250917_080314.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.57 confidence at location (479, 321)"
+2025-09-17 08:03:15,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20250917_080315.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 08:03:23,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080323.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:24,violence_detected,0.5399999999999999,,1,,high,snapshots/violence_detected_20250917_080324.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-09-17 08:03:24,weapon_knife,0.43050262331962585,"(459, 345)",1,,high,snapshots/weapon_knife_20250917_080324.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.43 confidence at location (459, 345)"
+2025-09-17 08:03:31,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080331.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:31,weapon_knife,0.47368088364601135,"(462, 317)",1,,high,snapshots/weapon_knife_20250917_080331.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.47 confidence at location (462, 317)"
+2025-09-17 08:03:31,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20250917_080331.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 08:03:31,weapon_scissors,0.42677345871925354,"(441, 322)",1,,high,snapshots/weapon_scissors_20250917_080331.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.43 confidence at location (441, 322)"
+2025-09-17 08:03:36,fall_detected,0.85,,0,,high,snapshots/fall_detected_20250917_080336.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:37,weapon_scissors,0.5693377256393433,"(566, 296)",0,,high,snapshots/weapon_scissors_20250917_080337.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.57 confidence at location (566, 296)"
+2025-09-17 08:03:39,weapon_knife,0.41130492091178894,"(277, 587)",0,,high,snapshots/weapon_knife_20250917_080339.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (277, 587)"
+2025-09-17 08:03:40,fall_detected,0.85,,1,,high,snapshots/fall_detected_20250917_080340.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:41,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20250917_080341.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 08:03:41,weapon_knife,0.516616940498352,"(347, 448)",1,,high,snapshots/weapon_knife_20250917_080341.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.52 confidence at location (347, 448)"
+2025-09-17 08:03:42,weapon_scissors,0.5265053510665894,"(347, 423)",1,,high,snapshots/weapon_scissors_20250917_080342.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.53 confidence at location (347, 423)"
+2025-09-17 08:03:44,weapon_scissors,0.5459803342819214,"(354, 412)",1,,high,snapshots/weapon_scissors_20250917_080344.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.55 confidence at location (354, 412)"
+2025-09-17 08:03:46,weapon_scissors,0.509117603302002,"(349, 409)",1,,high,snapshots/weapon_scissors_20250917_080346.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.51 confidence at location (349, 409)"
+2025-09-17 08:03:48,weapon_knife,0.5281927585601807,"(316, 532)",1,,high,snapshots/weapon_knife_20250917_080348.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.53 confidence at location (316, 532)"
+2025-09-17 08:03:48,fall_detected,0.85,,0,,high,snapshots/fall_detected_20250917_080348.jpg,Person fall detected - Emergency response needed
+2025-09-17 08:03:53,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20250917_080353.jpg,Sudden running detected (speed: 50.0px/frame)
+2025-09-17 10:32:03,violence_detected,0.52,,2,,high,snapshots/violence_detected_20250917_103203.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-09-17 10:32:06,weapon_baseball bat,0.4789888262748718,"(278, 307)",2,,high,snapshots/weapon_baseball bat_20250917_103206.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.48 confidence at location (278, 307)"
+2025-09-17 10:32:10,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20250917_103210.jpg,Sudden running detected (speed: 54.1px/frame)
+2025-09-17 10:32:23,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250917_103223.jpg,Overcrowding detected - 5 people present
+2025-09-17 10:32:33,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250917_103233.jpg,Overcrowding detected - 5 people present
+2025-09-17 10:32:33,loitering,0.75,,5,,medium,snapshots/loitering_20250917_103233.jpg,Loitering detected - Duration: 15.1s
+2025-09-17 10:32:39,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20250917_103239.jpg,Overcrowding detected - 5 people present
+2025-10-08 23:04:11,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20251008_230411.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-08 23:10:21,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20251008_231021.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-08 23:20:34,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20251008_232034.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-09 14:18:54,loitering,0.75,,1,,medium,snapshots/loitering_20251009_141854.jpg,Loitering detected - Duration: 15.0s
+2025-10-09 14:18:54,weapon_scissors,0.5038924217224121,"(185, 446)",1,,high,snapshots/weapon_scissors_20251009_141854.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.50 confidence at location (185, 446)"
+2025-10-10 07:44:19,loitering,0.75,,1,,medium,snapshots/loitering_20251010_074419.jpg,Loitering detected - Duration: 15.0s
+2025-10-10 07:44:24,loitering,0.75,,1,,medium,snapshots/loitering_20251010_074424.jpg,Loitering detected - Duration: 20.0s
+2025-10-10 07:44:33,violence_detected,0.6199999999999999,,1,,high,snapshots/violence_detected_20251010_074433.jpg,Violence/Fighting detected (intensity: 0.62)
+2025-10-10 07:44:36,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251010_074436.jpg,Sudden running detected (speed: 63.4px/frame)
+2025-10-10 07:44:46,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20251010_074446.jpg,Sudden running detected (speed: 57.1px/frame)
+2025-10-10 07:44:46,violence_detected,0.5399999999999999,,1,,high,snapshots/violence_detected_20251010_074446.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:44:49,violence_detected,0.5199999999999999,,0,,high,snapshots/violence_detected_20251010_074449.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:44:57,violence_detected,0.5199999999999999,,0,,high,snapshots/violence_detected_20251010_074457.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:45:03,violence_detected,0.52,,0,,high,snapshots/violence_detected_20251010_074503.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:45:09,fall_detected,0.85,,0,,high,snapshots/fall_detected_20251010_074509.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:45:14,fall_detected,0.85,,0,,high,snapshots/fall_detected_20251010_074514.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:45:21,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074521.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:45:46,violence_detected,0.5399999999999999,,0,,high,snapshots/violence_detected_20251010_074546.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:46:02,weapon_knife,0.42064595222473145,"(466, 615)",0,,high,snapshots/weapon_knife_20251010_074602.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.42 confidence at location (466, 615)"
+2025-10-10 07:46:02,violence_detected,0.6199999999999999,,0,,high,snapshots/violence_detected_20251010_074602.jpg,Violence/Fighting detected (intensity: 0.62)
+2025-10-10 07:46:02,fall_detected,0.85,,0,,high,snapshots/fall_detected_20251010_074602.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:46:04,weapon_knife,0.7100356817245483,"(210, 493)",1,,high,snapshots/weapon_knife_20251010_074604.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.71 confidence at location (210, 493)"
+2025-10-10 07:46:04,violence_detected,0.52,,1,,high,snapshots/violence_detected_20251010_074604.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:46:04,weapon_scissors,0.47451645135879517,"(223, 358)",1,,high,snapshots/weapon_scissors_20251010_074604.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.47 confidence at location (223, 358)"
+2025-10-10 07:46:06,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20251010_074606.jpg,Sudden running detected (speed: 78.0px/frame)
+2025-10-10 07:46:07,weapon_knife,0.43312475085258484,"(292, 369)",1,,high,snapshots/weapon_knife_20251010_074607.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.43 confidence at location (292, 369)"
+2025-10-10 07:46:09,weapon_knife,0.6751424670219421,"(490, 338)",1,,high,snapshots/weapon_knife_20251010_074609.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.68 confidence at location (490, 338)"
+2025-10-10 07:46:11,weapon_knife,0.5146803855895996,"(435, 335)",1,,high,snapshots/weapon_knife_20251010_074611.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.51 confidence at location (435, 335)"
+2025-10-10 07:46:14,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074614.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:46:16,violence_detected,0.5599999999999999,,1,,high,snapshots/violence_detected_20251010_074616.jpg,Violence/Fighting detected (intensity: 0.56)
+2025-10-10 07:46:16,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20251010_074616.jpg,Sudden running detected (speed: 59.1px/frame)
+2025-10-10 07:46:21,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251010_074621.jpg,Sudden running detected (speed: 69.7px/frame)
+2025-10-10 07:46:23,weapon_knife,0.7456523180007935,"(233, 326)",1,,high,snapshots/weapon_knife_20251010_074623.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.75 confidence at location (233, 326)"
+2025-10-10 07:46:25,weapon_knife,0.8090834617614746,"(362, 329)",2,,high,snapshots/weapon_knife_20251010_074625.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.81 confidence at location (362, 329)"
+2025-10-10 07:46:27,weapon_knife,0.7571751475334167,"(522, 304)",1,,high,snapshots/weapon_knife_20251010_074627.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.76 confidence at location (522, 304)"
+2025-10-10 07:46:31,weapon_knife,0.5472826957702637,"(402, 308)",2,,high,snapshots/weapon_knife_20251010_074631.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.55 confidence at location (402, 308)"
+2025-10-10 07:46:33,weapon_knife,0.42642274498939514,"(673, 488)",1,,high,snapshots/weapon_knife_20251010_074633.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.43 confidence at location (673, 488)"
+2025-10-10 07:46:35,weapon_knife,0.6237331032752991,"(567, 396)",1,,high,snapshots/weapon_knife_20251010_074635.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.62 confidence at location (567, 396)"
+2025-10-10 07:46:36,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074636.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:46:54,violence_detected,0.52,,1,,high,snapshots/violence_detected_20251010_074654.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:46:56,violence_detected,0.52,,0,,high,snapshots/violence_detected_20251010_074656.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:47:01,weapon_knife,0.5001356601715088,"(66, 439)",1,,high,snapshots/weapon_knife_20251010_074701.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.50 confidence at location (66, 439)"
+2025-10-10 07:47:02,fall_detected,0.85,,0,,high,snapshots/fall_detected_20251010_074702.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:47:02,weapon_scissors,0.6979049444198608,"(648, 461)",0,,high,snapshots/weapon_scissors_20251010_074702.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.70 confidence at location (648, 461)"
+2025-10-10 07:47:04,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20251010_074704.jpg,Sudden running detected (speed: 63.9px/frame)
+2025-10-10 07:47:05,weapon_scissors,0.552910327911377,"(543, 525)",0,,high,snapshots/weapon_scissors_20251010_074705.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.55 confidence at location (543, 525)"
+2025-10-10 07:47:07,weapon_knife,0.6150445938110352,"(334, 365)",1,,high,snapshots/weapon_knife_20251010_074707.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.62 confidence at location (334, 365)"
+2025-10-10 07:47:08,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074708.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:47:10,weapon_knife,0.43147119879722595,"(434, 406)",1,,high,snapshots/weapon_knife_20251010_074710.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.43 confidence at location (434, 406)"
+2025-10-10 07:47:11,violence_detected,0.52,,1,,high,snapshots/violence_detected_20251010_074711.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:47:12,weapon_knife,0.5234403610229492,"(388, 367)",1,,high,snapshots/weapon_knife_20251010_074712.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.52 confidence at location (388, 367)"
+2025-10-10 07:47:14,violence_detected,0.5199999999999999,,1,,high,snapshots/violence_detected_20251010_074714.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-10-10 07:47:14,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074714.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:47:14,sudden_running,0.7,,1,,medium,snapshots/sudden_running_20251010_074714.jpg,Sudden running detected (speed: 50.0px/frame)
+2025-10-10 07:47:16,weapon_baseball bat,0.6590893268585205,"(1041, 492)",1,,high,snapshots/weapon_baseball bat_20251010_074716.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.66 confidence at location (1041, 492)"
+2025-10-10 07:47:16,violence_detected,0.54,,1,,high,snapshots/violence_detected_20251010_074716.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:47:18,weapon_knife,0.4559479057788849,"(937, 440)",1,,high,snapshots/weapon_knife_20251010_074718.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.46 confidence at location (937, 440)"
+2025-10-10 07:47:22,violence_detected,0.5399999999999999,,1,,high,snapshots/violence_detected_20251010_074722.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:47:24,weapon_knife,0.5108065605163574,"(574, 612)",2,,high,snapshots/weapon_knife_20251010_074724.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.51 confidence at location (574, 612)"
+2025-10-10 07:47:25,violence_detected,0.54,,1,,high,snapshots/violence_detected_20251010_074725.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:47:26,weapon_scissors,0.401178777217865,"(188, 402)",1,,high,snapshots/weapon_scissors_20251010_074726.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.40 confidence at location (188, 402)"
+2025-10-10 07:47:27,weapon_knife,0.5680217146873474,"(475, 348)",2,,high,snapshots/weapon_knife_20251010_074727.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.57 confidence at location (475, 348)"
+2025-10-10 07:47:27,sudden_running,0.7,,3,,medium,snapshots/sudden_running_20251010_074727.jpg,Sudden running detected (speed: 62.0px/frame)
+2025-10-10 07:47:29,weapon_knife,0.5740326642990112,"(519, 342)",1,,high,snapshots/weapon_knife_20251010_074729.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.57 confidence at location (519, 342)"
+2025-10-10 07:47:32,weapon_knife,0.4262944161891937,"(519, 337)",2,,high,snapshots/weapon_knife_20251010_074732.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.43 confidence at location (519, 337)"
+2025-10-10 07:47:34,weapon_knife,0.4213697612285614,"(524, 332)",1,,high,snapshots/weapon_knife_20251010_074734.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.42 confidence at location (524, 332)"
+2025-10-10 07:47:36,weapon_knife,0.5339877009391785,"(510, 336)",2,,high,snapshots/weapon_knife_20251010_074736.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.53 confidence at location (510, 336)"
+2025-10-10 07:47:38,weapon_knife,0.5118680596351624,"(511, 369)",2,,high,snapshots/weapon_knife_20251010_074738.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.51 confidence at location (511, 369)"
+2025-10-10 07:47:41,weapon_knife,0.46387624740600586,"(509, 407)",1,,high,snapshots/weapon_knife_20251010_074741.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.46 confidence at location (509, 407)"
+2025-10-10 07:47:41,loitering,0.75,,1,,medium,snapshots/loitering_20251010_074741.jpg,Loitering detected - Duration: 15.1s
+2025-10-10 07:47:43,weapon_knife,0.5387884974479675,"(507, 378)",1,,high,snapshots/weapon_knife_20251010_074743.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.54 confidence at location (507, 378)"
+2025-10-10 07:47:45,weapon_scissors,0.44299808144569397,"(429, 406)",2,,high,snapshots/weapon_scissors_20251010_074745.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.44 confidence at location (429, 406)"
+2025-10-10 07:47:45,weapon_knife,0.40807852149009705,"(532, 358)",2,,high,snapshots/weapon_knife_20251010_074745.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (532, 358)"
+2025-10-10 07:47:45,weapon_baseball bat,0.5311756730079651,"(561, 450)",1,,high,snapshots/weapon_baseball bat_20251010_074745.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.53 confidence at location (561, 450)"
+2025-10-10 07:47:47,weapon_scissors,0.462128221988678,"(460, 386)",2,,high,snapshots/weapon_scissors_20251010_074747.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.46 confidence at location (460, 386)"
+2025-10-10 07:47:47,violence_detected,0.68,,2,,high,snapshots/violence_detected_20251010_074747.jpg,Violence/Fighting detected (intensity: 0.68)
+2025-10-10 07:47:47,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074747.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:47:50,weapon_scissors,0.4254273474216461,"(467, 386)",2,,high,snapshots/weapon_scissors_20251010_074750.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.43 confidence at location (467, 386)"
+2025-10-10 07:47:52,weapon_scissors,0.46394670009613037,"(460, 387)",1,,high,snapshots/weapon_scissors_20251010_074752.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.46 confidence at location (460, 387)"
+2025-10-10 07:47:53,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074753.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:47:54,weapon_scissors,0.4055232107639313,"(447, 396)",2,,high,snapshots/weapon_scissors_20251010_074754.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.41 confidence at location (447, 396)"
+2025-10-10 07:47:57,weapon_knife,0.45667219161987305,"(417, 332)",1,,high,snapshots/weapon_knife_20251010_074757.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.46 confidence at location (417, 332)"
+2025-10-10 07:47:58,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074758.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:47:59,weapon_knife,0.40986019372940063,"(413, 359)",1,,high,snapshots/weapon_knife_20251010_074759.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (413, 359)"
+2025-10-10 07:48:00,weapon_scissors,0.40754419565200806,"(413, 408)",1,,high,snapshots/weapon_scissors_20251010_074800.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.41 confidence at location (413, 408)"
+2025-10-10 07:48:03,weapon_scissors,0.44789281487464905,"(413, 398)",2,,high,snapshots/weapon_scissors_20251010_074803.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.45 confidence at location (413, 398)"
+2025-10-10 07:48:03,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074803.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:04,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251010_074804.jpg,Sudden running detected (speed: 71.9px/frame)
+2025-10-10 07:48:04,weapon_knife,0.44967973232269287,"(282, 423)",2,,high,snapshots/weapon_knife_20251010_074804.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.45 confidence at location (282, 423)"
+2025-10-10 07:48:05,weapon_scissors,0.5683081746101379,"(221, 411)",1,,high,snapshots/weapon_scissors_20251010_074805.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.57 confidence at location (221, 411)"
+2025-10-10 07:48:05,violence_detected,0.64,,1,,high,snapshots/violence_detected_20251010_074805.jpg,Violence/Fighting detected (intensity: 0.64)
+2025-10-10 07:48:08,weapon_scissors,0.44096001982688904,"(530, 394)",1,,high,snapshots/weapon_scissors_20251010_074808.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.44 confidence at location (530, 394)"
+2025-10-10 07:48:08,weapon_knife,0.4517171084880829,"(588, 338)",1,,high,snapshots/weapon_knife_20251010_074808.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.45 confidence at location (588, 338)"
+2025-10-10 07:48:12,weapon_baseball bat,0.5913965106010437,"(569, 373)",1,,high,snapshots/weapon_baseball bat_20251010_074812.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.59 confidence at location (569, 373)"
+2025-10-10 07:48:15,violence_detected,0.7,,1,,high,snapshots/violence_detected_20251010_074815.jpg,Violence/Fighting detected (intensity: 0.70)
+2025-10-10 07:48:15,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074815.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:16,weapon_scissors,0.4583706855773926,"(495, 397)",1,,high,snapshots/weapon_scissors_20251010_074816.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.46 confidence at location (495, 397)"
+2025-10-10 07:48:16,weapon_knife,0.5632717609405518,"(502, 390)",2,,high,snapshots/weapon_knife_20251010_074816.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.56 confidence at location (502, 390)"
+2025-10-10 07:48:18,weapon_baseball bat,0.457841157913208,"(559, 386)",2,,high,snapshots/weapon_baseball bat_20251010_074818.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.46 confidence at location (559, 386)"
+2025-10-10 07:48:20,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074820.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:24,weapon_baseball bat,0.4453916549682617,"(365, 508)",1,,high,snapshots/weapon_baseball bat_20251010_074824.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.45 confidence at location (365, 508)"
+2025-10-10 07:48:25,violence_detected,0.5800000000000001,,1,,high,snapshots/violence_detected_20251010_074825.jpg,Violence/Fighting detected (intensity: 0.58)
+2025-10-10 07:48:26,weapon_knife,0.6068593263626099,"(101, 344)",2,,high,snapshots/weapon_knife_20251010_074826.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.61 confidence at location (101, 344)"
+2025-10-10 07:48:28,weapon_knife,0.4002804160118103,"(387, 307)",1,,high,snapshots/weapon_knife_20251010_074828.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.40 confidence at location (387, 307)"
+2025-10-10 07:48:31,weapon_knife,0.4388456642627716,"(418, 403)",1,,high,snapshots/weapon_knife_20251010_074831.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.44 confidence at location (418, 403)"
+2025-10-10 07:48:33,weapon_knife,0.4526114761829376,"(405, 386)",3,,high,snapshots/weapon_knife_20251010_074833.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.45 confidence at location (405, 386)"
+2025-10-10 07:48:35,weapon_knife,0.566943883895874,"(288, 431)",1,,high,snapshots/weapon_knife_20251010_074835.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.57 confidence at location (288, 431)"
+2025-10-10 07:48:35,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251010_074835.jpg,Sudden running detected (speed: 72.8px/frame)
+2025-10-10 07:48:37,weapon_knife,0.49810007214546204,"(523, 445)",2,,high,snapshots/weapon_knife_20251010_074837.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.50 confidence at location (523, 445)"
+2025-10-10 07:48:38,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074838.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:39,weapon_scissors,0.4241220951080322,"(663, 430)",1,,high,snapshots/weapon_scissors_20251010_074839.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.42 confidence at location (663, 430)"
+2025-10-10 07:48:40,weapon_knife,0.42397600412368774,"(666, 429)",1,,high,snapshots/weapon_knife_20251010_074840.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.42 confidence at location (666, 429)"
+2025-10-10 07:48:43,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074843.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:44,weapon_knife,0.5248858332633972,"(687, 408)",1,,high,snapshots/weapon_knife_20251010_074844.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.52 confidence at location (687, 408)"
+2025-10-10 07:48:46,weapon_knife,0.49610641598701477,"(658, 359)",1,,high,snapshots/weapon_knife_20251010_074846.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.50 confidence at location (658, 359)"
+2025-10-10 07:48:48,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074848.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:48,weapon_knife,0.5175288319587708,"(655, 362)",1,,high,snapshots/weapon_knife_20251010_074848.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.52 confidence at location (655, 362)"
+2025-10-10 07:48:53,loitering,0.75,,2,,medium,snapshots/loitering_20251010_074853.jpg,Loitering detected - Duration: 15.0s
+2025-10-10 07:48:53,fall_detected,0.85,,2,,high,snapshots/fall_detected_20251010_074853.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:48:53,weapon_knife,0.41091448068618774,"(666, 395)",1,,high,snapshots/weapon_knife_20251010_074853.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (666, 395)"
+2025-10-10 07:48:56,weapon_knife,0.41095423698425293,"(718, 443)",1,,high,snapshots/weapon_knife_20251010_074856.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.41 confidence at location (718, 443)"
+2025-10-10 07:48:58,violence_detected,0.5599999999999999,,1,,high,snapshots/violence_detected_20251010_074858.jpg,Violence/Fighting detected (intensity: 0.56)
+2025-10-10 07:48:58,weapon_knife,0.6313108801841736,"(414, 425)",1,,high,snapshots/weapon_knife_20251010_074858.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.63 confidence at location (414, 425)"
+2025-10-10 07:49:00,violence_detected,0.5800000000000001,,1,,high,snapshots/violence_detected_20251010_074900.jpg,Violence/Fighting detected (intensity: 0.58)
+2025-10-10 07:49:00,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074900.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:49:01,weapon_knife,0.4418664276599884,"(430, 463)",1,,high,snapshots/weapon_knife_20251010_074901.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.44 confidence at location (430, 463)"
+2025-10-10 07:49:02,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251010_074902.jpg,Sudden running detected (speed: 57.0px/frame)
+2025-10-10 07:49:03,weapon_baseball bat,0.43635475635528564,"(231, 288)",1,,high,snapshots/weapon_baseball bat_20251010_074903.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.44 confidence at location (231, 288)"
+2025-10-10 07:49:05,weapon_baseball bat,0.4090571701526642,"(439, 300)",1,,high,snapshots/weapon_baseball bat_20251010_074905.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.41 confidence at location (439, 300)"
+2025-10-10 07:49:06,weapon_scissors,0.5640434622764587,"(295, 432)",1,,high,snapshots/weapon_scissors_20251010_074905.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.56 confidence at location (295, 432)"
+2025-10-10 07:49:08,weapon_scissors,0.4069768786430359,"(252, 452)",1,,high,snapshots/weapon_scissors_20251010_074908.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.41 confidence at location (252, 452)"
+2025-10-10 07:49:08,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074908.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:49:10,weapon_scissors,0.41664984822273254,"(343, 497)",1,,high,snapshots/weapon_scissors_20251010_074910.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.42 confidence at location (343, 497)"
+2025-10-10 07:49:12,weapon_scissors,0.515318751335144,"(349, 494)",1,,high,snapshots/weapon_scissors_20251010_074912.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.52 confidence at location (349, 494)"
+2025-10-10 07:49:14,fall_detected,0.85,,1,,high,snapshots/fall_detected_20251010_074914.jpg,Person fall detected - Emergency response needed
+2025-10-10 07:49:14,weapon_scissors,0.5748445987701416,"(258, 519)",1,,high,snapshots/weapon_scissors_20251010_074914.jpg,"CRITICAL WEAPON ALERT: scissors detected with 0.57 confidence at location (258, 519)"
+2025-10-10 07:49:18,weapon_knife,0.48024266958236694,"(368, 399)",1,,high,snapshots/weapon_knife_20251010_074918.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.48 confidence at location (368, 399)"
+2025-10-10 07:49:18,violence_detected,0.5399999999999999,,1,,high,snapshots/violence_detected_20251010_074918.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:49:20,weapon_knife,0.7920433282852173,"(374, 361)",1,,high,snapshots/weapon_knife_20251010_074920.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.79 confidence at location (374, 361)"
+2025-10-10 07:49:20,violence_detected,0.7,,1,,high,snapshots/violence_detected_20251010_074920.jpg,Violence/Fighting detected (intensity: 0.70)
+2025-10-10 07:49:22,weapon_knife,0.7717170715332031,"(374, 351)",1,,high,snapshots/weapon_knife_20251010_074922.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.77 confidence at location (374, 351)"
+2025-10-10 07:49:22,violence_detected,0.7,,1,,high,snapshots/violence_detected_20251010_074922.jpg,Violence/Fighting detected (intensity: 0.70)
+2025-10-10 07:49:23,weapon_baseball bat,0.7584228515625,"(362, 451)",1,,high,snapshots/weapon_baseball bat_20251010_074923.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.76 confidence at location (362, 451)"
+2025-10-10 07:49:25,violence_detected,0.54,,1,,high,snapshots/violence_detected_20251010_074925.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-10-10 07:49:38,loitering,0.75,,1,,medium,snapshots/loitering_20251010_074938.jpg,Loitering detected - Duration: 15.1s
+2025-10-10 07:49:43,loitering,0.75,,1,,medium,snapshots/loitering_20251010_074943.jpg,Loitering detected - Duration: 20.1s
+2025-10-10 11:54:38,fall_detected,0.85,,3,,high,snapshots/fall_detected_20251010_115438.jpg,Person fall detected - Emergency response needed
+2025-11-01 10:41:09,sudden_running,0.7,,3,,medium,snapshots/sudden_running_20251101_104109.jpg,Sudden running detected (speed: 60.9px/frame)
+2025-11-01 10:41:25,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104125.jpg,Loitering detected - Duration: 15.1s
+2025-11-01 10:42:04,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251101_104204.jpg,Sudden running detected (speed: 70.1px/frame)
+2025-11-01 10:42:11,violence_detected,0.54,,2,,high,snapshots/violence_detected_20251101_104211.jpg,Violence/Fighting detected (intensity: 0.54)
+2025-11-01 10:43:17,violence_detected,0.5199999999999999,,2,,high,snapshots/violence_detected_20251101_104317.jpg,Violence/Fighting detected (intensity: 0.52)
+2025-11-01 10:43:18,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251101_104318.jpg,Sudden running detected (speed: 54.6px/frame)
+2025-11-01 10:43:20,loitering,0.75,,2,,medium,snapshots/loitering_20251101_104320.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 10:43:25,loitering,0.75,,2,,medium,snapshots/loitering_20251101_104325.jpg,Loitering detected - Duration: 20.0s
+2025-11-01 10:43:30,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251101_104330.jpg,Sudden running detected (speed: 54.3px/frame)
+2025-11-01 10:44:11,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251101_104411.jpg,Sudden running detected (speed: 50.5px/frame)
+2025-11-01 10:44:20,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_104420.jpg,Sudden running detected (speed: 51.7px/frame)
+2025-11-01 10:44:25,sudden_running,0.7,,3,,medium,snapshots/sudden_running_20251101_104425.jpg,Sudden running detected (speed: 57.5px/frame)
+2025-11-01 10:44:34,loitering,0.75,,2,,medium,snapshots/loitering_20251101_104434.jpg,Loitering detected - Duration: 15.1s
+2025-11-01 10:44:39,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104439.jpg,Loitering detected - Duration: 20.1s
+2025-11-01 10:44:45,loitering,0.75,,2,,medium,snapshots/loitering_20251101_104445.jpg,Loitering detected - Duration: 25.2s
+2025-11-01 10:44:49,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_104449.jpg,Sudden running detected (speed: 51.6px/frame)
+2025-11-01 10:44:50,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104450.jpg,Loitering detected - Duration: 30.3s
+2025-11-01 10:45:03,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104503.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 10:45:32,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104532.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 10:45:37,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104537.jpg,Loitering detected - Duration: 20.0s
+2025-11-01 10:45:56,loitering,0.75,,3,,medium,snapshots/loitering_20251101_104556.jpg,Loitering detected - Duration: 15.1s
+2025-11-01 11:25:17,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112517.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:25:28,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112528.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:25:29,sudden_running,0.7,,6,,medium,snapshots/sudden_running_20251101_112529.jpg,Sudden running detected (speed: 50.6px/frame)
+2025-11-01 11:25:32,loitering,0.75,,6,,medium,snapshots/loitering_20251101_112532.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:25:37,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112537.jpg,Loitering detected - Duration: 20.1s
+2025-11-01 11:25:39,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112539.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:25:45,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112545.jpg,Sudden running detected (speed: 54.1px/frame)
+2025-11-01 11:25:49,overcrowding,0.8,,6,,medium,snapshots/overcrowding_20251101_112549.jpg,Overcrowding detected - 6 people present
+2025-11-01 11:25:51,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112551.jpg,Sudden running detected (speed: 52.6px/frame)
+2025-11-01 11:25:59,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112559.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:26:07,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112607.jpg,Sudden running detected (speed: 57.1px/frame)
+2025-11-01 11:26:09,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112609.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:26:12,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112612.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:26:19,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112619.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:26:22,sudden_running,0.7,,6,,medium,snapshots/sudden_running_20251101_112622.jpg,Sudden running detected (speed: 50.2px/frame)
+2025-11-01 11:26:23,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112623.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:26:29,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112629.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:26:39,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112639.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:26:41,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112641.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:26:46,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112646.jpg,Loitering detected - Duration: 20.1s
+2025-11-01 11:26:49,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112649.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:26:51,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112651.jpg,Loitering detected - Duration: 25.1s
+2025-11-01 11:26:56,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112656.jpg,Loitering detected - Duration: 30.1s
+2025-11-01 11:26:59,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112659.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:27:09,loitering,0.75,,4,,medium,snapshots/loitering_20251101_112709.jpg,Loitering detected - Duration: 15.1s
+2025-11-01 11:27:11,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112711.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:27:12,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112712.jpg,Sudden running detected (speed: 53.1px/frame)
+2025-11-01 11:27:18,weapon_knife,0.44989070296287537,"(917, 646)",5,,high,snapshots/weapon_knife_20251101_112718.jpg,"CRITICAL WEAPON ALERT: knife detected with 0.45 confidence at location (917, 646)"
+2025-11-01 11:27:21,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112721.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:27:23,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112723.jpg,Sudden running detected (speed: 58.8px/frame)
+2025-11-01 11:27:29,sudden_running,0.7,,6,,medium,snapshots/sudden_running_20251101_112729.jpg,Sudden running detected (speed: 52.8px/frame)
+2025-11-01 11:27:32,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112732.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:27:32,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112732.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:27:43,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112743.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:27:52,sudden_running,0.7,,6,,medium,snapshots/sudden_running_20251101_112752.jpg,Sudden running detected (speed: 53.0px/frame)
+2025-11-01 11:27:53,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112753.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:27:57,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112757.jpg,Sudden running detected (speed: 51.7px/frame)
+2025-11-01 11:28:08,overcrowding,0.8,,6,,medium,snapshots/overcrowding_20251101_112808.jpg,Overcrowding detected - 6 people present
+2025-11-01 11:28:20,loitering,0.75,,4,,medium,snapshots/loitering_20251101_112820.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:28:24,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112824.jpg,Sudden running detected (speed: 83.6px/frame)
+2025-11-01 11:28:24,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112824.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:28:25,loitering,0.75,,4,,medium,snapshots/loitering_20251101_112825.jpg,Loitering detected - Duration: 20.1s
+2025-11-01 11:28:30,loitering,0.75,,3,,medium,snapshots/loitering_20251101_112830.jpg,Loitering detected - Duration: 25.1s
+2025-11-01 11:28:34,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112834.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:28:37,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_112837.jpg,Sudden running detected (speed: 57.0px/frame)
+2025-11-01 11:28:40,loitering,0.75,,4,,medium,snapshots/loitering_20251101_112840.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:28:45,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112845.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:28:48,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112848.jpg,Sudden running detected (speed: 50.4px/frame)
+2025-11-01 11:28:53,loitering,0.75,,5,,medium,snapshots/loitering_20251101_112853.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:28:56,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112856.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:28:57,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112857.jpg,Sudden running detected (speed: 52.9px/frame)
+2025-11-01 11:29:06,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112906.jpg,Sudden running detected (speed: 51.5px/frame)
+2025-11-01 11:29:06,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112906.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:29:25,loitering,0.75,,3,,medium,snapshots/loitering_20251101_112925.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:29:29,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_112929.jpg,Sudden running detected (speed: 63.1px/frame)
+2025-11-01 11:29:30,loitering,0.75,,3,,medium,snapshots/loitering_20251101_112930.jpg,Loitering detected - Duration: 20.1s
+2025-11-01 11:29:32,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112932.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:29:41,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112941.jpg,Sudden running detected (speed: 50.7px/frame)
+2025-11-01 11:29:46,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112946.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:29:52,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_112952.jpg,Sudden running detected (speed: 74.7px/frame)
+2025-11-01 11:29:56,loitering,0.75,,4,,medium,snapshots/loitering_20251101_112956.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:29:58,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_112958.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:30:01,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113001.jpg,Loitering detected - Duration: 20.0s
+2025-11-01 11:30:06,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113006.jpg,Loitering detected - Duration: 21.8s
+2025-11-01 11:30:14,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113014.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:30:19,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113019.jpg,Loitering detected - Duration: 20.0s
+2025-11-01 11:30:24,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113024.jpg,Loitering detected - Duration: 16.0s
+2025-11-01 11:30:29,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113029.jpg,Loitering detected - Duration: 30.1s
+2025-11-01 11:30:34,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113034.jpg,Loitering detected - Duration: 35.1s
+2025-11-01 11:30:39,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113039.jpg,Loitering detected - Duration: 40.2s
+2025-11-01 11:30:44,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113044.jpg,Loitering detected - Duration: 45.3s
+2025-11-01 11:30:49,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113049.jpg,Loitering detected - Duration: 50.3s
+2025-11-01 11:30:57,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113057.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:31:07,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113107.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:31:12,loitering,0.75,,5,,medium,snapshots/loitering_20251101_113112.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:31:17,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113117.jpg,Loitering detected - Duration: 20.1s
+2025-11-01 11:31:19,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113119.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:31:22,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113122.jpg,Loitering detected - Duration: 25.1s
+2025-11-01 11:31:27,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113127.jpg,Loitering detected - Duration: 30.2s
+2025-11-01 11:31:29,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113129.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:31:32,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113132.jpg,Loitering detected - Duration: 16.4s
+2025-11-01 11:31:37,loitering,0.75,,4,,medium,snapshots/loitering_20251101_113137.jpg,Loitering detected - Duration: 40.2s
+2025-11-01 11:31:39,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113139.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:31:48,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_113148.jpg,Sudden running detected (speed: 66.3px/frame)
+2025-11-01 11:32:07,violence_detected,0.58,,1,,high,snapshots/violence_detected_20251101_113207.jpg,Violence/Fighting detected (intensity: 0.58)
+2025-11-01 11:32:11,violence_detected,0.5800000000000001,,2,,high,snapshots/violence_detected_20251101_113211.jpg,Violence/Fighting detected (intensity: 0.58)
+2025-11-01 11:32:13,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_113213.jpg,Sudden running detected (speed: 55.0px/frame)
+2025-11-01 11:32:17,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113217.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:32:18,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_113218.jpg,Sudden running detected (speed: 56.9px/frame)
+2025-11-01 11:32:24,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251101_113224.jpg,Sudden running detected (speed: 57.1px/frame)
+2025-11-01 11:32:27,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113227.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:32:28,weapon_baseball bat,0.5419308543205261,"(504, 326)",4,,high,snapshots/weapon_baseball bat_20251101_113228.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.54 confidence at location (504, 326)"
+2025-11-01 11:32:30,weapon_baseball bat,0.4275439977645874,"(472, 389)",5,,high,snapshots/weapon_baseball bat_20251101_113230.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.43 confidence at location (472, 389)"
+2025-11-01 11:32:31,sudden_running,0.7,,6,,medium,snapshots/sudden_running_20251101_113231.jpg,Sudden running detected (speed: 56.3px/frame)
+2025-11-01 11:32:32,weapon_baseball bat,0.5808435082435608,"(585, 344)",3,,high,snapshots/weapon_baseball bat_20251101_113232.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.58 confidence at location (585, 344)"
+2025-11-01 11:32:37,fall_detected,0.85,,5,,high,snapshots/fall_detected_20251101_113237.jpg,Person fall detected - Emergency response needed
+2025-11-01 11:32:38,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113238.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:32:48,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113248.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:32:54,loitering,0.75,,3,,medium,snapshots/loitering_20251101_113254.jpg,Loitering detected - Duration: 15.0s
+2025-11-01 11:32:58,sudden_running,0.7,,3,,medium,snapshots/sudden_running_20251101_113258.jpg,Sudden running detected (speed: 54.1px/frame)
+2025-11-01 11:33:00,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113300.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:33:06,weapon_baseball bat,0.4542781710624695,"(533, 248)",4,,high,snapshots/weapon_baseball bat_20251101_113306.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.45 confidence at location (533, 248)"
+2025-11-01 11:33:07,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251101_113307.jpg,Sudden running detected (speed: 52.3px/frame)
+2025-11-01 11:33:10,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113310.jpg,Overcrowding detected - 5 people present
+2025-11-01 11:33:13,weapon_baseball bat,0.4923427700996399,"(476, 372)",3,,high,snapshots/weapon_baseball bat_20251101_113313.jpg,"CRITICAL WEAPON ALERT: baseball bat detected with 0.49 confidence at location (476, 372)"
+2025-11-01 11:33:22,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251101_113322.jpg,Overcrowding detected - 5 people present
+2025-11-04 07:38:03,violence_detected,0.4166666666666667,,2,,high,snapshots/violence_detected_20251104_073803.jpg,Violence/Fighting detected (intensity: 0.42)
+2025-11-04 07:38:03,multi_person_violence,0.95,,2,,high,snapshots/multi_person_violence_20251104_073803.jpg,Altercation detected between multiple people (intensity: 93.7)
+2025-11-04 07:38:05,violence_detected,0.4833333333333334,,1,,high,snapshots/violence_detected_20251104_073805.jpg,Violence/Fighting detected (intensity: 0.48)
+2025-11-04 07:38:22,multi_person_violence,0.95,,2,,high,snapshots/multi_person_violence_20251104_073822.jpg,Altercation detected between multiple people (intensity: 312.8)
+2025-11-04 07:38:30,violence_detected,0.5,,1,,high,snapshots/violence_detected_20251104_073830.jpg,Violence/Fighting detected (intensity: 0.50)
+2025-11-04 07:38:32,multi_person_violence,0.95,,2,,high,snapshots/multi_person_violence_20251104_073832.jpg,Altercation detected between multiple people (intensity: 342.0)
+2025-11-04 07:38:33,violence_detected,0.45,,1,,high,snapshots/violence_detected_20251104_073833.jpg,Violence/Fighting detected (intensity: 0.45)
+2025-11-04 07:38:35,violence_detected,0.55,,1,,high,snapshots/violence_detected_20251104_073835.jpg,Violence/Fighting detected (intensity: 0.55)
+2025-11-04 07:38:37,violence_detected,0.4833333333333334,,1,,high,snapshots/violence_detected_20251104_073837.jpg,Violence/Fighting detected (intensity: 0.48)
+2025-11-04 12:24:20,violence_detected,0.6333333333333333,,2,,high,snapshots/violence_detected_20251104_122420.jpg,Violence/Fighting detected (intensity: 0.63)
+2025-11-04 12:24:22,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122422.jpg,Altercation detected between multiple people (intensity: 376.5)
+2025-11-04 12:24:23,violence_detected,0.5,,3,,high,snapshots/violence_detected_20251104_122423.jpg,Violence/Fighting detected (intensity: 0.50)
+2025-11-04 12:24:23,sudden_running,0.7,,2,,medium,snapshots/sudden_running_20251104_122423.jpg,Sudden running detected (speed: 75.4px/frame)
+2025-11-04 12:24:24,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251104_122424.jpg,Overcrowding detected - 5 people present
+2025-11-04 12:24:24,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122424.jpg,Altercation detected between multiple people (intensity: 329.1)
+2025-11-04 12:24:25,violence_detected,0.55,,5,,high,snapshots/violence_detected_20251104_122425.jpg,Violence/Fighting detected (intensity: 0.55)
+2025-11-04 12:24:26,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122426.jpg,Altercation detected between multiple people (intensity: 170.2)
+2025-11-04 12:24:27,violence_detected,0.5333333333333333,,4,,high,snapshots/violence_detected_20251104_122427.jpg,Violence/Fighting detected (intensity: 0.53)
+2025-11-04 12:24:29,multi_person_violence,0.95,,3,,high,snapshots/multi_person_violence_20251104_122429.jpg,Altercation detected between multiple people (intensity: 145.1)
+2025-11-04 12:24:31,multi_person_violence,0.95,,3,,high,snapshots/multi_person_violence_20251104_122431.jpg,Altercation detected between multiple people (intensity: 92.1)
+2025-11-04 12:24:33,sudden_running,0.7,,3,,medium,snapshots/sudden_running_20251104_122433.jpg,Sudden running detected (speed: 51.4px/frame)
+2025-11-04 12:24:33,multi_person_violence,0.95,,3,,high,snapshots/multi_person_violence_20251104_122433.jpg,Altercation detected between multiple people (intensity: 293.2)
+2025-11-04 12:24:34,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251104_122434.jpg,Overcrowding detected - 5 people present
+2025-11-04 12:24:35,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122435.jpg,Altercation detected between multiple people (intensity: 176.3)
+2025-11-04 12:24:40,loitering,0.75,,4,,medium,snapshots/loitering_20251104_122440.jpg,Loitering detected - Duration: 15.0s
+2025-11-04 12:24:41,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122441.jpg,Altercation detected between multiple people (intensity: 37.0)
+2025-11-04 12:24:42,violence_detected,0.6,,4,,high,snapshots/violence_detected_20251104_122442.jpg,Violence/Fighting detected (intensity: 0.60)
+2025-11-04 12:24:43,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122443.jpg,Altercation detected between multiple people (intensity: 35.5)
+2025-11-04 12:24:54,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122454.jpg,Altercation detected between multiple people (intensity: 165.4)
+2025-11-04 12:24:54,loitering,0.75,,4,,medium,snapshots/loitering_20251104_122454.jpg,Loitering detected - Duration: 15.1s
+2025-11-04 12:24:56,multi_person_violence,0.95,,5,,high,snapshots/multi_person_violence_20251104_122456.jpg,Altercation detected between multiple people (intensity: 162.5)
+2025-11-04 12:24:56,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251104_122456.jpg,Overcrowding detected - 5 people present
+2025-11-04 12:24:57,sudden_running,0.7,,5,,medium,snapshots/sudden_running_20251104_122457.jpg,Sudden running detected (speed: 54.2px/frame)
+2025-11-04 12:24:59,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122459.jpg,Altercation detected between multiple people (intensity: 483.7)
+2025-11-04 12:24:59,loitering,0.75,,5,,medium,snapshots/loitering_20251104_122459.jpg,Loitering detected - Duration: 17.7s
+2025-11-04 12:25:02,multi_person_violence,0.95,,5,,high,snapshots/multi_person_violence_20251104_122501.jpg,Altercation detected between multiple people (intensity: 115.6)
+2025-11-04 12:25:04,multi_person_violence,0.9330767644015567,,5,,high,snapshots/multi_person_violence_20251104_122504.jpg,Altercation detected between multiple people (intensity: 33.3)
+2025-11-04 12:25:06,multi_person_violence,0.95,,5,,high,snapshots/multi_person_violence_20251104_122506.jpg,Altercation detected between multiple people (intensity: 149.5)
+2025-11-04 12:25:07,violence_detected,0.45,,3,,high,snapshots/violence_detected_20251104_122507.jpg,Violence/Fighting detected (intensity: 0.45)
+2025-11-04 12:25:08,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122508.jpg,Altercation detected between multiple people (intensity: 176.6)
+2025-11-04 12:25:10,multi_person_violence,0.95,,3,,high,snapshots/multi_person_violence_20251104_122510.jpg,Altercation detected between multiple people (intensity: 308.5)
+2025-11-04 12:25:11,overcrowding,0.8,,5,,medium,snapshots/overcrowding_20251104_122511.jpg,Overcrowding detected - 5 people present
+2025-11-04 12:25:12,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122512.jpg,Altercation detected between multiple people (intensity: 157.0)
+2025-11-04 12:25:15,sudden_running,0.7,,4,,medium,snapshots/sudden_running_20251104_122515.jpg,Sudden running detected (speed: 60.2px/frame)
+2025-11-04 12:25:15,multi_person_violence,0.95,,4,,high,snapshots/multi_person_violence_20251104_122515.jpg,Altercation detected between multiple people (intensity: 36.2)
+2025-11-04 12:25:17,multi_person_violence,0.95,,3,,high,snapshots/multi_person_violence_20251104_122517.jpg,Altercation detected between multiple people (intensity: 218.2)
